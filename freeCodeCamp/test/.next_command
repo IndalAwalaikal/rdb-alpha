@@ -157,3 +157,4 @@ ls --color=auto -a
 tree website
 find
 cd client/
+mkdir assets
