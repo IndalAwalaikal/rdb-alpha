@@ -254,3 +254,8 @@ find . -name "toms-website"
 find -name "toms-website"
 find
 find toms-website
+find
+cd website-boilerplate/
+find
+cd ..
+find website-boilerplate
