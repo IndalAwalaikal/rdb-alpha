@@ -216,3 +216,4 @@ rmdir fonts
 ls --color=auto --help
 rm --help
 rm -r fonts
+ls --color=auto
