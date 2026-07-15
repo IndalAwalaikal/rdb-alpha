@@ -110,3 +110,4 @@ cd ..
 rm background.jpg
 cd website/
 rm background.jpg
+ls --color=auto
