@@ -162,3 +162,16 @@ cd assets/
 mkdir images
 cd images/
 touch background.jpg
+cd ../..
+cd ../../..
+ls --color=auto
+cd project/
+ls --color=auto
+cd website/
+ls --color=auto
+cd client/assets/images/
+cd ../..
+cd client/assets/images/
+cd /assets/images/
+cd assets/images/
+cd ../../..
