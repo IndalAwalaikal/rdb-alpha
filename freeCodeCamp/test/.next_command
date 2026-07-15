@@ -147,3 +147,12 @@ find -name "styles.css"
 find -namae "src" -type d
 find -namae "src"
 find -name "src"
+ls --color=auto
+pwd
+tree
+ls --color=auto
+ls --color=auto -R
+tree
+ls --color=auto -a
+tree website
+find
