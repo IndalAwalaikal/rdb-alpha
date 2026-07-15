@@ -111,3 +111,4 @@ rm background.jpg
 cd website/
 rm background.jpg
 ls --color=auto
+cp header.png images/
