@@ -144,3 +144,6 @@ find --help
 find . -name "index.html"
 find -name "index.html"
 find -name "styles.css"
+find -namae "src" -type d
+find -namae "src"
+find -name "src"
