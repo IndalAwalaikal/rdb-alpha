@@ -240,3 +240,10 @@ ls --color=auto
 mv website website-boilerplate
 ls --color=auto
 cp --help
+cp -r boilerplate toms-website
+ls --color=auto
+cd website-boilerplate/
+ls --color=auto
+cp -r website-boilerplate toms-website
+cd ..
+cp -r website-boilerplate toms-website
